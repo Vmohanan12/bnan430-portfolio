@@ -1,45 +1,78 @@
 # bnan430-portfolio
-Data Visualization Course portfolio, this will include the completion of assignments in Excel, Tableau, PowerBI through Datacamp, Adobe Express, and various AI tools.
 
-Initial E-Commerce Profitability Analysis, You have been given the company's order extract and asked to make sense of it, A link of your work book: https://public.tableau.com/app/profile/vasu.mohanan/viz/AdvancingworkbookPT1/Exploratorydash#1 If i was doing this again I would have planned earlier to do it over chunks of time. 
+# Vasu Mohanan | Business Analytics Portfolio
 
-Account Profitability and Service Tiers, Analyze Southwest Office Solutions’ customer profitability to identify where accounts are losing money and recommend a FY2026 account service policy improvement using Excel and Tableau. a link to my workbook: https://public.tableau.com/app/profile/vasu.mohanan/viz/AdvancinginExcelandTableauPT2/AccountPortfolioDashboard
+## About Me
 
-BNAN430, Completed sept28,2026, https://public.tableau.com/views/Datacampcertificate/PowerBI1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+I am a Business Analytics student at the University of Arizona's Eller College of Management, graduating in May 2027. I am pursuing analyst opportunities in capital markets and financial analytics, with an interest in using data to support business and investment decisions. My experience includes Excel, Tableau, Power BI, Python, and data-driven business analysis.
 
-BNAN430, Completed on Oct5, 2026, https://public.tableau.com/views/Datacampcertificate/PowerBI2?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-In Flex 4 I calculated the Profit Margin Ratio by dividing Total Profit by Total Sales. I would make it a measure because it can change when Anita or Marcus filters the data by year or other categories. Keeping it in the Power BI model lets them see the calculation update automatically instead of having to recalculate it in the workbook.
+- [Tableau Public](https://public.tableau.com/app/profile/vasu.mohanan)
+- [LinkedIn](www.linkedin.com/in/vasu-mohanan)
 
-BNAN430, Completed Oct 12, 2026, https://public.tableau.com/views/Datacampcertificate/PowerBIstory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-I am prepared to contribute to business intelligence work at Southwest Office Solutions because my coursework has given me experience analyzing data and presenting findings through visualizations. In Flex 4 I built an Account Portfolio Dashboard in Tableau that compared net contributions across service tiers and used a scatter plot to show the relationship between account revenue and net contributions. I also recommended reducing discounting for Inside Sales accounts because negative net contributions and higher average discounts suggested a potential profitability issue. In Power BI I would build on this work by using conditional formatting in a table or matrix to highlight unprofitable accounts making it easier for Marcus to identify which accounts need attention. I could also use a scatter plot to help identify relationships between revenue and profitability across individual accounts.
-At Southwest I would use Excel for quick calculations and data cleaning like i did in flex 3 and 4 before using it in tableau. I would choose the tool based on the business question and the needs of the audience. One area I still need to develop is experience using Power BI with real company data and publishing reports for other employees. I would close this gap by practicing with realistic business datasets and learning how to publish and maintain, and improve reports that support business decisions.
+## Featured Work
 
+### Launch the Texas Pilot: 68 Eligible Customers at a 42.8% Eligibility Rate
 
-BNAN430, Completed on Oct 19th, 2026, Bear Down Bank Customer and cards
-https://public.tableau.com/app/profile/vasu.mohanan/viz/BearDownBankCustomerandcards/DesignJustification
-If i were to do this again i would keep more information while creating the graphs so it makes it easier in the future which chart / visual I pick when showing the information. 
+**Client:** Bear Down Bank · **For:** Jordan Ellis, VP of Card Growth · **Decision:** Which customer group should receive the first Wildcat Rewards Card offer?
 
+**Recommendation:** Launch the initial pilot in Texas, where 68 customers qualify at a 42.8% eligibility rate, compared with 20.4% overall under the original eligibility criteria.
 
-Advancing in Excel & Tableau – Part 4: Wildcat Rewards Card Analysis — Which customer group should Bear Down Bank target for its first Wildcat Rewards credit card offer? https://public.tableau.com/app/profile/vasu.mohanan/viz/CardDetailscreditdebitcardprofilecleaned/ExploratoryDashboard?publish=yes If I completed this analysis again, I would explore additional customer segments to identify more targeted pilot opportunities.
+**Built with:** Tableau (parameters, interactive filters, data visualization), Excel
 
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/vasu.mohanan/viz/CardDetailscreditdebitcardprofilecleaned/ExploratoryDashboard?publish=yes)
 
-Adobe Express – Data Storytelling (November 2, 2026) Client: Bear Down Bank, Executive: Jordan Ellis, VP of Card Growth, Recommendation: Launch the first Wildcat Rewards credit card pilot in Texas. I created a one-page Adobe Express report recommending Texas because it has 68 eligible customers and a 42.8% eligibility rate, compared with 20.4% overall.
+### Prioritize Tables for Margin Recovery: $16,937 in Losses
 
-Project Links:
-https://github.com/Vmohanan12/bnan430-portfolio/blob/main/adobe/mohanan-data-storytelling.pdf
-https://new.express.adobe.com/id/urn:aaid:sc:VA6C2:9d5f00d6-d900-40bc-b33f-82c25ae8b0f3?accept=true&invite=true&promoid=Z2G1FQKR&mv=other
-https://github.com/Vmohanan12/bnan430-portfolio/blob/main/adobe/README.md
+**Client:** Southwest Office Solutions · **For:** Anita Reyes · **Decision:** Which product subcategory should be prioritized for margin recovery?
 
-Design Justification: I used a horizontal bar chart to compare state eligibility rates and highlighted Texas to make the recommendation clear. I removed unrelated visuals from my earlier Tableau dashboard to focus on eligible customer counts and qualification rates.
+**Recommendation:** Prioritize Tables for profitability improvement because they generated the largest loss among the product subcategories analyzed.
 
-Adobe Training: Completed November 2, 2026.
+**Built with:** Tableau (interactive dashboards, focus color, action titles), Excel
 
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/vasu.mohanan/viz/AdvancingworkbookPT1/Exploratorydash)
 
-Adobe Express – Wildcat Rewards Product Pitch (November 2026) Client: Bear Down Bank, Executive: Jordan Ellis, VP of Card Growth, Consulting Brand: Mohanan Analytics
-Recommendation: Approve a six-week Wildcat Rewards credit card pilot in Texas. I created a six-slide Adobe Express pitch deck proposing a targeted pilot in Texas. My previous analysis identified 68 eligible Texas customers with a 42.8% eligibility rate, compared with 20.4% overall. The presentation explains the business opportunity, pilot approach, supporting data, six-week timeline, and final recommendation.
-Project Links: 
-https://new.express.adobe.com/id/urn:aaid:sc:VA6C2:c1d7965e-8393-4e55-a606-74b9f62c6805?accept=true&invite=true&promoid=Z2G1FQKR&mv=other
-https://github.com/Vmohanan12/bnan430-portfolio/blob/main/adobe/Mohanan%20Analytics%20%E2%80%93%20Wildcat%20Rewards%20Texas%20Pilot%20Pitch.pdf
-Toughest Objection: The biggest concern is whether 68 eligible customers are enough to justify a pilot. I addressed this by recommending a limited initial launch to evaluate customer response before considering expansion.
-AI Use: I used ChatGPT to help organize the presentation, brainstorm the slide wording, and explore possible visual layouts. The supporting data and charts came from my previous coursework.
-Adobe Training: Training completed: Nov 16th, 2026.
+### Improve Account Profitability by Reviewing Inside Sales Discounts
+
+**Client:** Southwest Office Solutions · **For:** Marcus Reyes, VP of Sales · **Decision:** Which account discount policy should change for FY2026?
+
+**Recommendation:** Review and reduce excessive discounts for Inside Sales accounts. The analysis identifies a relationship between higher average discounts and negative net contributions.
+
+**Built with:** Tableau (scatterplots, segmentation, interactive filters), Excel
+
+**Data limitation:** Duplicate observations in the original Excel pivot table may overstate aggregate contribution totals.
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/vasu.mohanan/viz/AdvancinginExcelandTableauPT2/AccountPortfolioDashboard)
+
+## More Work
+
+- [Bear Down Bank — Customer and Card Analysis](https://public.tableau.com/app/profile/vasu.mohanan/viz/BearDownBankCustomerandcards/DesignJustification): Analysis of customer and card information to support card replacement planning.
+- [Adobe Express — Data Storytelling Report](adobe/mohanan-data-storytelling.pdf): A one-page executive report recommending Texas for the Wildcat Rewards Card pilot.
+- [Adobe Express — Wildcat Rewards Product Pitch](adobe/Mohanan%20Analytics%20%E2%80%93%20Wildcat%20Rewards%20Texas%20Pilot%20Pitch.pdf): A six-slide consulting presentation proposing a targeted six-week pilot in Texas.
+
+## Training and Credentials
+
+### Microsoft Power BI — DataCamp
+
+Completed Power BI coursework covering business intelligence, data visualization, calculations, and interactive reporting.
+
+- [Power BI Training — September 28, 2026](https://public.tableau.com/views/Datacampcertificate/PowerBI1)
+- [Power BI Training — October 5, 2026](https://public.tableau.com/views/Datacampcertificate/PowerBI2)
+- [Power BI Training Portfolio](https://public.tableau.com/views/Datacampcertificate/PowerBIstory)
+- [Power BI Certificates](power-bi/)
+
+### Adobe Digital Academy
+
+- Data Storytelling — Completed November 2, 2026
+- Adobe Express Product Pitch Training — Completed November 16, 2026
+- [Adobe Work Samples and Credentials](adobe/)
+
+### AI Fluency
+
+- AI Fluency: Framework & Foundations
+- [AI Training and Work Samples](ai/)
+
+## How I Use AI
+
+I use generative AI tools such as ChatGPT to brainstorm analytical approaches, critique visualizations, improve written communication, and identify opportunities to simplify dashboards. I do not rely on AI to invent data or independently validate numerical findings, and I remain responsible for the accuracy of my analysis and recommendations.
+
+[View my AI training and work samples](ai/)
