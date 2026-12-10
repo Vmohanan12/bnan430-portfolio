@@ -7,7 +7,7 @@
 I am a Business Analytics student at the University of Arizona's Eller College of Management, graduating in May 2027. I am pursuing analyst opportunities in capital markets and financial analytics, with an interest in using data to support business and investment decisions. My experience includes Excel, Tableau, Power BI, Python, and data-driven business analysis.
 
 - [Tableau Public](https://public.tableau.com/app/profile/vasu.mohanan)
-- [LinkedIn]([www.linkedin.com/in/vasu-mohanan](https://www.linkedin.com/in/vasu-mohanan/))
+- [LinkedIn](https://www.linkedin.com/in/vasu-mohanan))
 
 ## Featured Work
 
